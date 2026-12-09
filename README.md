@@ -27,7 +27,10 @@ git clone https://github.com/dv-18/vinyl-collector-skill.git
 cp -r vinyl-collector-skill/vinyl-collector ~/.claude/skills/
 ```
 
-### ChatGPT, Gemini and other assistants
+### ChatGPT (Custom GPT)
+Everything for building a Custom GPT is in [`custom-gpt/`](custom-gpt/): instructions, knowledge file, logo and a step-by-step [setup guide](custom-gpt/SETUP.md).
+
+### Gemini and other assistants
 Copy the contents of [`vinyl-collector/SKILL.md`](vinyl-collector/SKILL.md) (everything below the `---` header) into a Custom GPT, Gem, project instructions or system prompt.
 
 ## Example prompts
@@ -43,6 +46,7 @@ Copy the contents of [`vinyl-collector/SKILL.md`](vinyl-collector/SKILL.md) (eve
 ```
 vinyl-collector/
 └── SKILL.md   # the skill: frontmatter + instructions
+custom-gpt/    # ChatGPT Custom GPT: instructions, knowledge, logo, setup
 ```
 
 ## Contributing
